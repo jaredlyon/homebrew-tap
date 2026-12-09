@@ -1,15 +1,15 @@
 class Gracetop < Formula
   desc "Read-only terminal monitor for NVIDIA GB10 / DGX Spark unified memory"
   homepage "https://github.com/jaredlyon/gracetop"
-  version "0.1.0"
+  version "0.2.0"
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jaredlyon/gracetop/releases/download/v0.1.0/gracetop-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7f0a6a46f650cc52f8ceb9b1c6fbc799c16595a42f0046161b9fbd154bf7fc21"
+      url "https://github.com/jaredlyon/gracetop/releases/download/v0.2.0/gracetop-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "156fd85dbe7fb488b901764e832ed77744553a08f91138914dc76dfb989040a9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jaredlyon/gracetop/releases/download/v0.1.0/gracetop-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a6b0aa75f8f24414940de8419a6dcd3a12cc9e85cc353b91a7d8595d10f7ed63"
+      url "https://github.com/jaredlyon/gracetop/releases/download/v0.2.0/gracetop-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "cb51da8a38e56ea615de89a3c6ad041c46cd90ee473e90dfef7880a77d3ff862"
     end
   end
   license "Apache-2.0"
